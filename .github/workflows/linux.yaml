@@ -99,6 +99,7 @@ jobs:
                 --without-included-gettext \
                 --enable-threads=posix \
                 --libdir=/usr/lib \
+                --disable-libsanitizer \
                 --disable-vtable-verify \
                 --with-system-zlib \
                 --with-target-system-zlib=auto \
