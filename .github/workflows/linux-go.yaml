@@ -172,9 +172,10 @@ jobs:
       - name: Make install (plus docs)
         if: success()
         run: |
+          set -x
           cd ../build
           sudo make install
-          sudo make install-info-gotools
+          sudo make install-info-gotools || sudo make -C gotools install-info
           sudo make install-dvi-gotools
           sudo make install-pdf-gotools
           sudo make install-html-gotools
