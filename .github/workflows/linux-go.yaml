@@ -179,7 +179,7 @@ jobs:
           sudo make install-dvi-gotools || cp -v gcc/doc/gccgo.dvi .
           sudo make install-pdf-gotools || cp -v gcc/doc/gccgo.pdf .
           sudo make install-html-gotools || sudo make -C gotools install-html
-          sudo make dir.info
+          sudo make dir.info || sudo make installdirs
 
       - name: Tests
         if: success()
