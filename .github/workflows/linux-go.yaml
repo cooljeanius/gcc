@@ -175,7 +175,7 @@ jobs:
           set -x
           cd ../build
           sudo make install
-          sudo make install-info-gotools || sudo make -C gotools install-info
+          sudo make install-info-gotools || sudo make -C gotools install-man
           sudo make install-dvi-gotools
           sudo make install-pdf-gotools
           sudo make install-html-gotools
