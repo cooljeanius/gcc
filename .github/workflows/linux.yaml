@@ -154,7 +154,7 @@ jobs:
           set -x
           cd ../build
           sudo make install
-          sudo make install-info || sudo make -C gcc install-info
+          sudo make install-info || sudo make -C gcc srcinfo
           sudo make install-dvi
           sudo make install-pdf
           sudo make install-html
