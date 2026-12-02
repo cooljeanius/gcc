@@ -157,8 +157,8 @@ jobs:
           sudo make install-info || sudo make -C gcc srcinfo
           sudo make install-dvi || cp -v gcc/doc/*.dvi .
           sudo make install-pdf || cp -v gcc/doc/*.pdf .
-          sudo make install-html || cp -v gcc/doc/*.html .
-          sudo make dir.info
+          sudo make install-html || cp -v gcc/HTML/gcc-*/*/*.html .
+          sudo make dir.info || sudo make installdirs
 
       - name: Tests
         if: success()
