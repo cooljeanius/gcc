@@ -132,7 +132,6 @@ lines
      I'm doing this in C++ so that I can do operator overloading and not
      have to modify so damned much of the existing code.  */
 
-  extern "C" {
 #include <stdio.h>
 #include <stddef.h>
 #include <limits.h>
@@ -151,6 +150,8 @@ lines
 
 #include "ansidecl.h"
 #include "auto-host.h"
+#include "system.h"
+#include "coretypes.h"
 #include "hwint.h"
 
 #undef EXTRA_MODES_FILE
@@ -169,12 +170,7 @@ lines
     };
 #undef DEFTREECODE
 
-#define class klass
-
 #include "real.h"
-
-#undef class
-  }
 
 /* We never produce signals from the library.  Thus setjmp need do nothing.  */
 #undef setjmp
